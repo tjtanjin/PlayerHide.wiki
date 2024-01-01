@@ -56,3 +56,11 @@ The plugin comes with the following permissions and their associated commands/ac
 - `phide.reload`
   - Command: /phide reload
   - Description: reload the plugin
+
+# Hex Color Codes
+As of version **1.1.1**, the plugin also supports hex color codes in messages. An example usage for red (#ff0000) color in the reload message is as shown below:
+- '#ff0000PlayerHide has been reloaded!'
+
+Note that since `#` is now identified as a special character for hex color code, you will need to escape it with `\#` if you want to use `#` in your string without it being interpreted as a color code.
+
+Normal minecraft color codes (e.g. `'&c'`) are still supported!
