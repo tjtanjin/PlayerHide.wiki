@@ -37,7 +37,7 @@ Although it looks lengthy, the fields are actually very straightforward! The `it
 
 # WorldGuard Regions
 
-For server owners looking to allow/deny the use of PlayerHide in specific WorldGuard regions, there is a `apply-playerhide` flag that is automatically included if you have WorldGuard installed on your server. By default, PlayerHide works in all worlds/regions but you can use the `apply-playerhide` flag to allow/deny usage within regions.
+For server owners looking to **allow/deny** the use of PlayerHide in specific WorldGuard regions, there is a `apply-playerhide` flag that is automatically included if you have WorldGuard (**version 7+**) installed on your server **and** your server is running **1.13+**. By default, PlayerHide works in all worlds/regions but you can use the `apply-playerhide` flag to **allow/deny** usage within regions.
 
 Note that if `apply-playerhide` is set to **deny**, players who enter the region will experience the following:
 - Unable to use PlayerHide item
