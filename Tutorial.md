@@ -35,6 +35,17 @@ item:
 ```
 Although it looks lengthy, the fields are actually very straightforward! The `item-on-join` field determines if players are given the toggle item on join. If set to **false**, you can effectively ignore all other fields! Otherwise, `allow-drop` sets whether a player is allowed to throw/drop the toggle item while the `item` and its children attributes allow you to customize your toggle item.
 
+# WorldGuard Regions
+
+For server owners looking to allow/deny the use of PlayerHide in specific WorldGuard regions, there is a `apply-playerhide` flag that is automatically included if you have WorldGuard installed on your server. By default, PlayerHide works in all worlds/regions but you can use the `apply-playerhide` flag to allow/deny usage within regions.
+
+Note that if `apply-playerhide` is set to **deny**, players who enter the region will experience the following:
+- Unable to use PlayerHide item
+- Unable to use PlayerHide toggle commands
+- Lose all existing PlayerHide state (if previously player was hiding other players, they will now be visible)
+
+In summary, regions that **deny** `apply-playerhide` will behave as if the plugin does not exist.
+
 # Commands & Permissions
 
 The plugin comes with the following permissions and their associated commands/actions:
