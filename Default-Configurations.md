@@ -50,6 +50,8 @@ item:
 prefix: '&6[&bPlayerHide&6] '
 
 # messages that support placeholders have them listed as comments on the right of the message
+# hexadeciaml color codes are also supported (e.g. #ff0000, #00ff00)
+# if you need # in your string but not as a color code, escape it with \ (e.g. \#hashtag)
 
 # general messages
 reload-success: '&bPlayerHide &ahas been reloaded!'
@@ -64,13 +66,20 @@ toggle-self-success: '&aYour visibility of others has been toggled to: &b%state%
 toggle-others-success: '&aVisibility for &b%player% &ahas been toggled to: &b%state%' # %player%, %state%
 toggle-self-fail: '&cFailed to toggle visibility!' # %player%
 toggle-others-fail: '&cFailed to toggle visibility for &b%player%&c!' # %player%
+toggle-self-region-denied: '&cUnable to toggle visibility in current region!'
+toggle-others-region-denied: '&cUnable to toggle visibility due to region &b%player% &cis in!'
+
+# state messages
+# the keyword used in %state% placeholders in above toggle messages in case you wish to use other terms
+visible-state: 'VISIBLE'
+hidden-state: 'HIDDEN'
 
 # format for help command
 help-header: '&b----- &6Commands &b-----'
 help-body: |
-  &a/phide help &b- view a list of help options
-  &a/phide toggle &b- toggle visibility for self
-  &a/phide toggle <name> &b- toggle visibility for others
-  &a/phide reload &b- reloads the plugin
+  &a/phide help &b- view the list of commands
+  &a/phide toggle &b- toggle self visibility of other players
+  &a/phide toggle <name> &b- toggle a specific player's visibility of other players
+  &a/phide reload &b- reload the plugin
 help-footer: '&6Type &e/phide help %page% &6to view next page' # %page% is the next page number
 ```
