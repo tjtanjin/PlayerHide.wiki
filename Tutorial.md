@@ -35,7 +35,7 @@ item:
 ```
 Although it looks lengthy, the fields are actually very straightforward! The `item-on-join` field determines if players are given the toggle item on join. If set to **false**, you can effectively ignore all other fields! Otherwise, `allow-drop` sets whether a player is allowed to throw/drop the toggle item while the `item` and its children attributes allow you to customize your toggle item.
 
-# WorldGuard Regions
+# WorldGuard Integrations
 
 For server owners looking to **allow/deny** the use of PlayerHide in specific WorldGuard regions, there is a `apply-playerhide` flag that is automatically included if you have WorldGuard (**version 7+**) installed on your server **and** your server is running **1.13+**. By default, PlayerHide works in all worlds/regions but you can use the `apply-playerhide` flag to **allow/deny** usage within regions.
 
