@@ -29,11 +29,22 @@ item:
   name: "&bPlayerHide Stick"
   slot: 0
   material: STICK
+  enchanted: false
+  lore:
+    - "&6Right click &ato toggle on!"
+item-toggled-on:
+  disabled: false
+  name: "&bPlayerHide Stick"
+  slot: 0
+  material: STICK
   enchanted: true
   lore:
-    - "&6Right click &ato toggle!"
+    - "&6Right click &ato toggle off!"
+
 ```
-Although it looks lengthy, the fields are actually very straightforward! The `item-on-join` field determines if players are given the toggle item on join. If set to **false**, you can effectively ignore all other fields! Otherwise, `allow-drop` sets whether a player is allowed to throw/drop the toggle item while the `item` and its children attributes allow you to customize your toggle item.
+Although it looks lengthy, the fields are actually very straightforward! The `item-on-join` field determines if players are given the toggle item on join. If set to **false**, you can effectively ignore all other fields! On the other hand, `allow-drop` sets whether a player is allowed to throw/drop the toggle item.
+
+Lastly, `item` and `item-toggled-on` both determine the toggle item given to players. By default, `item` is shown when user is toggled off while `item-toggled-on` is shown when user is toggled on. This is to provide visual aid for players to know when they have toggled other players to be hidden. You may however `disable` the `item-toggled-on` which means `item` will always be shown regardless of toggle state. The remaining children attributes allow you to customize your toggle item.
 
 # WorldGuard Integration
 
@@ -68,6 +79,10 @@ The plugin comes with the following permissions and their associated commands/ac
   - Command: /phide reload
   - Description: reload the plugin
 
+- `phide.exempt`
+  - Command: None
+  - Description: exempt a player from being hidden by the plugin
+
 # Hex Color Codes
 As of version **1.3.0**, the plugin also supports hex color codes throughout the plugin. An example usage for red (#ff0000) color in the reload message is as shown below:
 - '#ff0000PlayerHide has been reloaded!'
@@ -75,3 +90,8 @@ As of version **1.3.0**, the plugin also supports hex color codes throughout the
 Note that since `#` is now identified as a special character for hex color code, you will need to escape it with `\#` if you want to use `#` in your string without it being interpreted as a color code.
 
 Normal minecraft color codes (e.g. `'&c'`) are still supported!
+
+# PAPI Placeholders
+
+The plugin also provides its own [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. Currently, it supports a single placeholder to return the player toggle state as shown below:
+- `%phide_player_status%` - current state of player (defined in **en.yml** - `visible-state`/`hidden-state`)
