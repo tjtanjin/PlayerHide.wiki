@@ -34,6 +34,9 @@ item-on-join: true
 # allow players to drop the item
 allow-drop: false
 
+# allow players to move the item
+allow-move: false
+
 # material, name, slot of item and whether item should be enchanted
 item:
   name: "&bPlayerHide Stick"
