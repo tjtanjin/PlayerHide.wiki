@@ -25,6 +25,7 @@ The item section can be found within the **Item Configurations** section. The fi
 ```
 item-on-join: true
 allow-drop: false
+allow-move: false
 item:
   name: "&bPlayerHide Stick"
   slot: 0
@@ -42,7 +43,7 @@ item-toggled-on:
     - "&6Right click &ato toggle off!"
 
 ```
-Although it looks lengthy, the fields are actually very straightforward! The `item-on-join` field determines if players are given the toggle item on join. If set to **false**, you can effectively ignore all other fields! On the other hand, `allow-drop` sets whether a player is allowed to throw/drop the toggle item.
+Although it looks lengthy, the fields are actually very straightforward! The `item-on-join` field determines if players are given the toggle item on join. If set to **false**, you can effectively ignore all other fields! On the other hand, `allow-drop` sets whether a player is allowed to throw/drop the toggle item while `allow-move` sets whether a player can move it.
 
 Lastly, `item` and `item-toggled-on` both determine the toggle item given to players. By default, `item` is shown when user is toggled off while `item-toggled-on` is shown when user is toggled on. This is to provide visual aid for players to know when they have toggled other players to be hidden. You may however `disable` the `item-toggled-on` which means `item` will always be shown regardless of toggle state. The remaining children attributes allow you to customize your toggle item.
 
